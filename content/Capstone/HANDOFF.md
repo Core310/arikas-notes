@@ -40,7 +40,7 @@ Deployment specifications:
 - Local application port: $9030$ bound strictly to internal loopback $127.0.0.1$
 - Process supervisor: systemd user service `innospec-inventory.service`
 - Local web server and reverse proxy: Caddy reverse proxy routing inbound traffic to localhost port $9030$
-- Public edge access: Cloudflare tunnel providing TLS encryption and edge termination at `https://capstone.somethingsomething.fyi`
+- Public edge access: Cloudflare tunnel providing TLS encryption and edge termination during the semester deployment
 - Database engine: SQLite $3$ managed via `better-sqlite3` ($13.0.3$) at path `data/inventory.db`
 
 ### systemd Service Configuration
@@ -57,7 +57,7 @@ Type=simple
 WorkingDirectory=/opt/innospec-inventory-system
 Environment=NODE_ENV=production
 Environment=PORT=9030
-Environment=NEXT_PUBLIC_APP_URL=https://capstone.somethingsomething.fyi
+Environment=NEXT_PUBLIC_APP_URL=https://inventory.example.com
 Environment=PATH=$HOME/.nvm/versions/node/v26.7.0/bin:/usr/local/bin:/usr/bin:/bin
 ExecStart=$HOME/.nvm/versions/node/v26.7.0/bin/npm run start -- -p 9030 -H 127.0.0.1
 Restart=always

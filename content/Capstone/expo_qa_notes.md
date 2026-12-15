@@ -1,7 +1,7 @@
 # Group C Capstone Expo Q&A Notes
 
 Devon Atrium Poster Session: Dec 9, 11:30 AM - 1:30 PM (Group C evaluation slot at 1:02 PM)
-Live App: https://capstone.somethingsomething.fyi
+Deployment: Retired after Fall 2026 semester
 
 ## 1. Quick 15-Second Pitch
 
