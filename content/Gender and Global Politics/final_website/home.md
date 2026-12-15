@@ -1,0 +1,7 @@
+# Home: Institutional Responses to Campus Sexual Assault
+
+Campus sexual assault is usually framed as an isolated behavioral issue between two students, yet the response after an assault happens is almost always political. Universities sit at the intersection of federal civil rights mandates, local policing, donor leverage, and public relations risk. When a student reports an assault, the institution has to decide whether to prioritize student safety or protect its own reputation, enrollment numbers, and revenue streams.
+
+This project looks at why that institutional conflict consistently fails survivors. Across different legal systems, universities rely on quiet containment, slow hearings, and tight information control to keep scandals out of view. Looking at United States universities alongside a major #MeToo confrontation in China shows that silencing student complaints is not unique to one country.
+
+The site is organized into three main sections. Page 1 covers the formal machinery: federal laws like Title IX and the Clery Act, how internal campus hearings differ from criminal courts, and what happens step by step during a forensic rape kit exam. Page 2 examines four institutional case studies at Columbia, Cornell, the University of Minnesota, and Peking University. Page 3 turns to what students and advocates are doing right now, along with the legal backlash and nondisclosure settlements still blocking reform.

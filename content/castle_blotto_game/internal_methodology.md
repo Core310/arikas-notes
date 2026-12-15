@@ -1,6 +1,6 @@
 # ClearSet Internal Technical Document: Derivation Methodology, Mathematical Optimization, and Adversarial Audit
 
-## 1. Executive Summary & Problem Formulation
+## 1. Summary & Problem Formulation
 
 In the Colonel Blotto tournament Game 1, $N$ competitors each allocate $B = 100$ soldiers across $5$ castles with point values $V = [1, 2, 3, 4, 5]$ (total available match points: $15.0$). 
 

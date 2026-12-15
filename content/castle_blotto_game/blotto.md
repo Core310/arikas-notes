@@ -3,12 +3,12 @@
 
 - **Code**: For the empirical benchmark framework, dynamic programming solvers, and simulation code, see [GitHub: Core310/sequoiacap-pokebot](https://github.com/Core310/sequoiacap-pokebot).
 - **Continuation**: For the 4-way pod battle optimization, see [[blotto2]].
-- **Summary**: For executive recommendations and submission trade-offs across opponent regimes, see [[submission]].
+- **Summary**: For final submission recommendations and trade-offs across opponent regimes, see [[submission]].
 
-Again note:
+Key scoring rules:
 - Your final score is the average across ALL matchups
-- you still gain points even in a loss
-- Tie increases point average 
+- You still gain points even in a loss
+- Ties increase your point average
 
 Instead of running full 5-castle simulations against every opponent, tournament scoring breaks down castle by castle.
 
@@ -34,7 +34,7 @@ for castle, value in enumerate([1, 2, 3, 4, 5]):
 
 
 # Winning hands
-A friend when talking about this problem pointed out that it's a [Colonel Blotto](https://en.wikipedia.org/wiki/Blotto_game) game using an array size of 5: 
+A friend when talking about this problem pointed out that it's a Colonel Blotto game using an array size of 5: 
 $$
 S = [x_{1},x_{2},x_{3},x_{4},x_{5}]
 $$
@@ -283,7 +283,6 @@ Direct round-robin across all 25 frontier LLM submissions (24 matches each, max 
 | 23   | Opus High A3         | `[2, 12, 22, 30, 34]` | 5.333 (35.6%)            | 2W-1T-21L            |
 | 24   | Opus High B1         | `[2, 12, 22, 31, 33]` | 5.167 (34.4%)            | 1W-1T-22L            |
 | 25   | Sol High A           | `[7, 13, 20, 27, 33]` | 4.521 (30.1%)            | 0W-0T-24L            |
-|      |                      |                       |                          |                      |
 
 ### Counter-Solver Performance vs All 25 Submissions
 The algorithmic meta-solvers were constructed to exploit empirical distributions rather than theoretical game-theoretic priors:
@@ -336,7 +335,7 @@ To evaluate vulnerability against extreme, contrarian, or griefer strategies, fi
 ![Frontier LLM Troop Allocations Across Castles](castle_allocations_scatter.png)
 
 ### 5. Ex-Post Validation: The QSI Labs Leaderboard Reverse-Engineering Study
-After completing our multi-model harvesting experiments and deriving ClearSet Gamma `[3, 17, 32, 2, 46]`, we obtained an independent technical retrospective by QSI Labs (document [`1794189896498.pdf`](file:///home/arika/D/media/blotto_game/1794189896498.pdf), "Reverse-engineering a Blotto field: Learning an opponent population from leaderboard scores").
+After completing our multi-model harvesting experiments and deriving ClearSet Gamma `[3, 17, 32, 2, 46]`, we obtained an independent technical retrospective by QSI Labs (document [`1794189896498.pdf`](./1794189896498.pdf), "Reverse-engineering a Blotto field: Learning an opponent population from leaderboard scores").
 
 QSI approached Game 1 from an entirely different empirical angle: active system identification on the live Sequoia tournament leaderboard across 3,200 to 4,784 entrants (Oct 31 - Nov 3, 2026). Over 114 probe submissions, they treated each leaderboard score as a linear measurement constraining the five unknown marginal CDFs:
 $$

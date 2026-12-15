@@ -1,6 +1,6 @@
 # QSI Labs Technical Retrospective: Reverse-Engineering a Blotto Field (Document 1794189896498)
 
-- **Source Document**: [`1794189896498.pdf`](file:///home/arika/D/gh/sequoiacap-pokebot/1794189896498.pdf) (symlinked to `/home/arika/D/media/blotto_game/1794189896498.pdf`)
+- Source Document: [`1794189896498.pdf`](./1794189896498.pdf)
 - **Author**: QSI Labs (Technical Retrospective: Methods / Optimization)
 - **Tournament**: Sequoia Capital "No Limit" Castle Challenge (Game 1: Head-to-Head Colonel Blotto)
 - **Field Size**: 3,200 to 4,784 live entries (Oct 31 - Nov 3, 2026)

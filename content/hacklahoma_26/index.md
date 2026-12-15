@@ -57,3 +57,9 @@ We learned that the gap between open source code and a surveillance state is ter
 ## What's next for FNR Facial Net Recognizer
 
 Our immediate next step is optimizing the Frontalization pipeline to better handle extreme profile views. Beyond that, we want to flip the script: we plan to research Adversarial Patches, which are clothing or makeup patterns that can poison the data stream and make these very models fail. If we can build the surveillance tool, we can also build the shield to protect against it.
+
+## Project Notes
+- [[hacklahoma_26/setup|Setup]]
+- [[hacklahoma_26/imports|Imports]]
+- [[hacklahoma_26/iterators|Iterators]]
+- Back to [[index|Home]]

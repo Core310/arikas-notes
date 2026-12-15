@@ -3,7 +3,7 @@
 > You have 100 soldiers to split across 5 castles, worth 1, 2, 3, 4 and 5 points. Whole numbers only, adding up to exactly 100. Same castles, same 100 soldiers, but now you're in a random group of 4 applicants. Each castle goes to whoever sends the most soldiers to it (tied castles split their points). Players are ranked by total castle points, and only your finish counts: 1ST: 9 PTS / 2ND: 4 PTS / 3RD: 2 PTS / 4TH: 0 PTS. Players tied in the rankings split the payouts for those places. We reshuffle the groups thousands of times and average your results.
 
 - **Continuation**: Continued from the 2-player head-to-head empirical tournament in [[blotto]].
-- **Summary**: For executive recommendations and submission trade-offs across opponent regimes, see [[submission]].
+- **Summary**: For final submission recommendations and trade-offs across opponent regimes, see [[submission]].
 
 In Game 1, tournament points were additive across castles: because every matchup was head-to-head and scored strictly by castle points, linearity of expectation let us optimize each castle marginal independently with dynamic programming.
 
@@ -140,12 +140,12 @@ From the 30 empirical Game 2 submissions, ClearSet evaluated candidate counter-s
 
 ## Appendix A: Code
 The Game 2 simulation engines, benchmark runners, and plotting pipelines are:
-- [`benchmarks/pod_game_simulator.py`](file:///home/arika/D/gh/sequoiacap-pokebot/benchmarks/pod_game_simulator.py): Exhaustive $\binom{N-1}{3}$ 4-player pod combinatorial simulator and candidate evaluator.
-- [`benchmarks/run_live_game2_benchmark.py`](file:///home/arika/D/gh/sequoiacap-pokebot/benchmarks/run_live_game2_benchmark.py): Live evaluation harness across Prompt A, B, and C in clean context windows.
-- [`evaluations/verify_game2_robustness.py`](file:///home/arika/D/gh/sequoiacap-pokebot/evaluations/verify_game2_robustness.py): Castle-by-castle pod breakdown, Leave-One-Family-Out cross-validation, and Monte Carlo trembling-hand noise suite.
-- [`evaluations/audit_blotto_doc.py`](file:///home/arika/D/gh/sequoiacap-pokebot/evaluations/audit_blotto_doc.py): Deterministic autograder verifying all Game 1 and Game 2 metrics, 5-tuple sums, and solver evaluations.
-- [`evaluations/render_game2_chart.py`](file:///home/arika/D/gh/sequoiacap-pokebot/evaluations/render_game2_chart.py): Generates [`blotto2_scores_chart.png`](file:///home/arika/D/gh/sequoiacap-pokebot/blotto2_scores_chart.png) (mean payouts, finish shares, stacked allocation profiles).
-- [`evaluations/render_game2_scatter_chart.py`](file:///home/arika/D/gh/sequoiacap-pokebot/evaluations/render_game2_scatter_chart.py): Generates [`castle_allocations_scatter2.png`](file:///home/arika/D/gh/sequoiacap-pokebot/castle_allocations_scatter2.png) (scatter plot with family markers, jitter, and strategic threshold annotations).
+- [`benchmarks/pod_game_simulator.py`](https://github.com/Core310/sequoiacap-pokebot/blob/main/benchmarks/pod_game_simulator.py): Exhaustive $\binom{N-1}{3}$ 4-player pod combinatorial simulator and candidate evaluator.
+- [`benchmarks/run_live_game2_benchmark.py`](https://github.com/Core310/sequoiacap-pokebot/blob/main/benchmarks/run_live_game2_benchmark.py): Live evaluation harness across Prompt A, B, and C in clean context windows.
+- [`evaluations/verify_game2_robustness.py`](https://github.com/Core310/sequoiacap-pokebot/blob/main/evaluations/verify_game2_robustness.py): Castle-by-castle pod breakdown, Leave-One-Family-Out cross-validation, and Monte Carlo trembling-hand noise suite.
+- [`evaluations/audit_blotto_doc.py`](https://github.com/Core310/sequoiacap-pokebot/blob/main/evaluations/audit_blotto_doc.py): Deterministic autograder verifying all Game 1 and Game 2 metrics, 5-tuple sums, and solver evaluations.
+- [`evaluations/render_game2_chart.py`](https://github.com/Core310/sequoiacap-pokebot/blob/main/evaluations/render_game2_chart.py): Generates [`blotto2_scores_chart.png`](./blotto2_scores_chart.png) (mean payouts, finish shares, stacked allocation profiles).
+- [`evaluations/render_game2_scatter_chart.py`](https://github.com/Core310/sequoiacap-pokebot/blob/main/evaluations/render_game2_scatter_chart.py): Generates [`castle_allocations_scatter2.png`](./castle_allocations_scatter2.png) (scatter plot with family markers, jitter, and strategic threshold annotations).
 
 ## Appendix B: Game 2 Prompts
 The following prompts were fed to all models in clean context windows:
@@ -264,7 +264,7 @@ To stress-test sensitivity against opponent perturbations in 4-player pods, we e
 While ClearSet Gamma `[3, 28, 0, 0, 69]` leads all external counter-solvers at $\epsilon = 0$, $\epsilon = \pm 1$, and $\epsilon = \pm 2$, ClearSet Beta `[0, 30, 0, 0, 70]` slightly edges it at $\epsilon = \pm 3$ ($7.667$ vs $7.633$ EV) because $x_5 = 70$ and $x_2 = 30$ provide extra buffer when opponent bids jitter upward by up to 3 troops.
 
 ### 3. Edge Cases and Ex-Post QSI Comparison in 4-Player Pods
-Evaluating the five edge-case archetypes alongside QSI Labs' Game 1 leaderboard allocation (`[4, 6, 35, 48, 7]` from [`1794189896498.pdf`](file:///home/arika/D/media/blotto_game/1794189896498.pdf)) against the 30-model Game 2 field shows how severely the 4-player pod structure punishes non-Castle-5 strategies:
+Evaluating the five edge-case archetypes alongside QSI Labs' Game 1 leaderboard allocation (`[4, 6, 35, 48, 7]` from [`1794189896498.pdf`](./1794189896498.pdf)) against the 30-model Game 2 field shows how severely the 4-player pod structure punishes non-Castle-5 strategies:
 
 | Archetype | Allocation | Mean Payout (out of 9.0) | 1st % | 2nd % | 3rd % | 4th % |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

@@ -4,6 +4,7 @@ excalidraw-plugin: parsed
 tags:
   - excalidraw
 
+unlisted: true
 ---
 
 

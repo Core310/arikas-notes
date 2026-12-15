@@ -1,3 +1,31 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Improve Graph View readability and visual separation
+.graph {
+  & > .graph-outer {
+    height: 280px;
+    border-radius: 8px;
+    border: 1px solid var(--lightgray);
+    background-color: color-mix(in srgb, var(--light) 94%, var(--dark) 6%);
+
+    & > .global-graph-icon {
+      opacity: 0.75;
+      color: var(--dark);
+
+      &:hover {
+        opacity: 1;
+        background-color: var(--highlight);
+      }
+    }
+  }
+
+  & > .global-graph-outer {
+    background-color: rgba(0, 0, 0, 0.35);
+
+    & > .global-graph-container {
+      border-radius: 10px;
+      border: 1px solid var(--lightgray);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+    }
+  }
+}

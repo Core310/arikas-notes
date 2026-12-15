@@ -2,9 +2,9 @@
 
 - **Game 1**: For the full 25-model empirical benchmark and dynamic programming solver, see [[blotto]].
 - **Game 2**: For the full 30-model 4-player pod combinatorial benchmark and cross-validation, see [[blotto2]].
-- **PDF**: For the QSI Labs leaderboard reverse-engineering study, see [`1794189896498.pdf`](file:///home/arika/D/media/blotto_game/1794189896498.pdf).
+- **PDF**: For the QSI Labs leaderboard reverse-engineering study, see [`1794189896498.pdf`](./1794189896498.pdf).
 
-This executive document summarizes the final submission recommendations for Game 1 and Game 2, analyzing how applicant pool composition alters the optimal troop allocation.
+This guide breaks down the final submission recommendations for Game 1 and Game 2, analyzing how applicant pool composition alters the optimal troop allocation.
 
 ---
 
